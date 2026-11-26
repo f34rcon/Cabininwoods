@@ -1,0 +1,12 @@
+* text=auto
+*.cs text diff=csharp
+*.shader text
+*.unity text
+*.prefab text
+*.mat text
+*.asset binary
+*.terrainlayer text
+*.png binary
+*.jpg binary
+*.exr binary
+*.fbx binary
